@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#151142">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Moon Hop — прыжки Муна</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;overscroll-behavior:none;background:#151142;overflow:hidden;height:100%}
+main{position:fixed;inset:0;overflow:hidden}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+button{position:absolute;background:transparent;border:0;margin:0;padding:0;cursor:pointer;outline:none}
+button:focus-visible{outline:3px solid white;outline-offset:1px}
+#insets{position:fixed;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+</style>
+</head>
+<body>
+<main aria-label="Moon Hop">
+<canvas id="screen" aria-label="Направляй Муна влево и вправо. Прыжки автоматические. Пять звёзд дают ускорение."></canvas>
+<button id="play" aria-label="Играть"></button>
+<button id="music" aria-label="Музыка"></button>
+<button id="audio" aria-label="Звук"></button>
+<button id="extra" aria-label="Как играть"></button>
+<button id="home" aria-label="В меню"></button>
+</main>
+<div id="insets"></div>
+<script src="art.js"></script>
+<script src="music.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
